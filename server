@@ -1,0 +1,15 @@
+{
+  "name": "wild-arena-server",
+  "version": "1.0.0",
+  "description": "Wild Arena 3D Game Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
